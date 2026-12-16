@@ -1,0 +1,179 @@
+{
+  "lastScrapedAt": "2026-12-09T09:54:42.636Z",
+  "lastError": null,
+  "sourcesScanned": [
+    "arXiv (cs.LO / cs.CR / quant-ph)",
+    "GitHub (Lean4 / PQC / STARK)",
+    "NSF Funding Solicitations RSS"
+  ],
+  "items": [
+    {
+      "id": "live-gh-365697493",
+      "category": "build",
+      "title": "Open Ecosystem Target: leanprover-community/mathlib4",
+      "sponsorOrMarket": "GitHub Open Verification · Lean · 4,799 stars",
+      "horizonOrScale": "Updated 2026-12-09",
+      "fitNote": "Open-source Lean, ZK, or PQC infrastructure contributor opportunity",
+      "summary": "The math library of Lean 4",
+      "sourceUrl": "https://github.com/leanprover-community/mathlib4",
+      "sourceLabel": "GitHub Search API",
+      "discoveredAt": "2026-12-09T09:54:42.635Z"
+    },
+    {
+      "id": "live-gh-1482200031",
+      "category": "build",
+      "title": "Open Ecosystem Target: zhiran233/bitcoin-quantum-resilience",
+      "sponsorOrMarket": "GitHub Open Verification · Python · 400 stars",
+      "horizonOrScale": "Updated 2026-12-09",
+      "fitNote": "Open-source Lean, ZK, or PQC infrastructure contributor opportunity",
+      "summary": "Post-quantum BTC transaction authorization using P2MR and ML-DSA-65",
+      "sourceUrl": "https://github.com/zhiran233/bitcoin-quantum-resilience",
+      "sourceLabel": "GitHub Search API",
+      "discoveredAt": "2026-12-09T09:54:42.635Z"
+    },
+    {
+      "id": "live-gh-1225034055",
+      "category": "build",
+      "title": "Open Ecosystem Target: ignotusnemo/parano1d",
+      "sponsorOrMarket": "GitHub Open Verification · Rust · 52 stars",
+      "horizonOrScale": "Updated 2026-12-09",
+      "fitNote": "Open-source Lean, ZK, or PQC infrastructure contributor opportunity",
+      "summary": "Proof-native Layer 1 ordered by proof of work. State validated from genesis in O(1). Provable end-to-end post-quantum soundness from genesis at NIST PQC Category 1.",
+      "sourceUrl": "https://github.com/ignotusnemo/parano1d",
+      "sourceLabel": "GitHub Search API",
+      "discoveredAt": "2026-12-09T09:54:42.635Z"
+    },
+    {
+      "id": "live-gh-1489528856",
+      "category": "build",
+      "title": "Open Ecosystem Target: alexcalic/cloudfriend-security",
+      "sponsorOrMarket": "GitHub Open Verification · TypeScript · 73 stars",
+      "horizonOrScale": "Updated 2026-12-09",
+      "fitNote": "Open-source Lean, ZK, or PQC infrastructure contributor opportunity",
+      "summary": "Built by Cloudflare. Cloudfriend replaces conventional web security with an edge platform: distributed compute, DDoS mitigation, encrypted DNS, behavioural bot detection, post quantum transport.",
+      "sourceUrl": "https://github.com/alexcalic/cloudfriend-security",
+      "sourceLabel": "GitHub Search API",
+      "discoveredAt": "2026-12-09T09:54:42.635Z"
+    },
+    {
+      "id": "live-gh-75785240",
+      "category": "build",
+      "title": "Open Ecosystem Target: authelia/authelia",
+      "sponsorOrMarket": "GitHub Open Verification · Go · 29,876 stars",
+      "horizonOrScale": "Updated 2026-12-09",
+      "fitNote": "Open-source Lean, ZK, or PQC infrastructure contributor opportunity",
+      "summary": "The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.",
+      "sourceUrl": "https://github.com/authelia/authelia",
+      "sourceLabel": "GitHub Search API",
+      "discoveredAt": "2026-12-09T09:54:42.634Z"
+    },
+    {
+      "id": "live-nsf-9e9b6f56bf",
+      "category": "grants",
+      "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+      "sponsorOrMarket": "U.S. National Science Foundation · Live Solicitation",
+      "horizonOrScale": "Fri, 04 Dec 2026",
+      "fitNote": "Non-dilutive federal research & translation solicitation",
+      "summary": "The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerates discovery and deployment...",
+      "sourceUrl": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future",
+      "sourceLabel": "NSF Funding RSS",
+      "discoveredAt": "2026-12-09T09:54:42.607Z"
+    },
+    {
+      "id": "live-nsf-85a5e8232f",
+      "category": "grants",
+      "title": "Accelerated Bachelor's to PhD (AccelPhD)",
+      "sponsorOrMarket": "U.S. National Science Foundation · Live Solicitation",
+      "horizonOrScale": "Thu, 03 Dec 2026",
+      "fitNote": "Non-dilutive federal research & translation solicitation",
+      "summary": "The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and in...",
+      "sourceUrl": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "sourceLabel": "NSF Funding RSS",
+      "discoveredAt": "2026-12-09T09:54:42.607Z"
+    },
+    {
+      "id": "live-nsf-ca15d25530",
+      "category": "grants",
+      "title": "Major Research Instrumentation Program (MRI)",
+      "sponsorOrMarket": "U.S. National Science Foundation · Live Solicitation",
+      "horizonOrScale": "Fri, 06 Nov 2026",
+      "fitNote": "Non-dilutive federal research & translation solicitation",
+      "summary": "Supports the acquisition and development of advanced, shared scientific and engineering research instruments to expand research capabilities, advance scientific discovery, and provide hands-on training opportunities.Supports th...",
+      "sourceUrl": "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program",
+      "sourceLabel": "NSF Funding RSS",
+      "discoveredAt": "2026-12-09T09:54:42.607Z"
+    },
+    {
+      "id": "live-nsf-1a09143247",
+      "category": "grants",
+      "title": "Supplemental Funding Requests to Support Super Intelligence (SI) Innovation in the Presidential SI Challenge",
+      "sponsorOrMarket": "U.S. National Science Foundation · Live Solicitation",
+      "horizonOrScale": "Tue, 27 Oct 2026",
+      "fitNote": "Non-dilutive federal research & translation solicitation",
+      "summary": "Invites supplemental funding requests from current awardees in the STEM Education (EDU) and Technology, Innovation and Partnerships (TIP) Directorates to support the Presidential SI Challenge.Invites supplemental funding reques...",
+      "sourceUrl": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si",
+      "sourceLabel": "NSF Funding RSS",
+      "discoveredAt": "2026-12-09T09:54:42.607Z"
+    },
+    {
+      "id": "live-arxiv-2612.13676v1",
+      "category": "hackathons",
+      "title": "arXiv Preprint Catalyst: All Gates in the Two-Qutrit Dual-Unitary Hierarchy",
+      "sponsorOrMarket": "arXiv Primary Feed · Live Research Signal",
+      "horizonOrScale": "Published 2026-12-08",
+      "fitNote": "Formal verification, cryptography & quantum frontier signal",
+      "summary": "Dual-unitary circuits, which remain unitary when space and time are exchanged, are exactly solvable minimal models of quantum chaos. A complete parametrization of their gates is only known for qubits, which lack the perfect two...",
+      "sourceUrl": "https://arxiv.org/abs/2612.13676v1",
+      "sourceLabel": "arXiv API",
+      "discoveredAt": "2026-12-09T09:54:42.598Z"
+    },
+    {
+      "id": "live-arxiv-2612.13670v1",
+      "category": "hackathons",
+      "title": "arXiv Preprint Catalyst: Time crystal based on negative moment of inertia",
+      "sponsorOrMarket": "arXiv Primary Feed · Live Research Signal",
+      "horizonOrScale": "Published 2026-12-08",
+      "fitNote": "Formal verification, cryptography & quantum frontier signal",
+      "summary": "We discuss an idealized model in which the fluctuations of quantum fields produce a negative moment of inertia. We show that the thermodynamic ground state of this system corresponds to a spontaneously rotating time-crystalline...",
+      "sourceUrl": "https://arxiv.org/abs/2612.13670v1",
+      "sourceLabel": "arXiv API",
+      "discoveredAt": "2026-12-09T09:54:42.598Z"
+    },
+    {
+      "id": "live-arxiv-2612.13664v1",
+      "category": "hackathons",
+      "title": "arXiv Preprint Catalyst: A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes",
+      "sponsorOrMarket": "arXiv Primary Feed · Live Research Signal",
+      "horizonOrScale": "Published 2026-12-08",
+      "fitNote": "Formal verification, cryptography & quantum frontier signal",
+      "summary": "We propose a decoder that exploits the lift structure of binary quantum low-density parity-check (LDPC) codes to decode a measured binary syndrome. In a suitable basis, each sparse binary block in the second lift represents mul...",
+      "sourceUrl": "https://arxiv.org/abs/2612.13664v1",
+      "sourceLabel": "arXiv API",
+      "discoveredAt": "2026-12-09T09:54:42.598Z"
+    },
+    {
+      "id": "live-arxiv-2612.13694v1",
+      "category": "hackathons",
+      "title": "arXiv Preprint Catalyst: Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+      "sponsorOrMarket": "arXiv Primary Feed · Live Research Signal",
+      "horizonOrScale": "Published 2026-12-08",
+      "fitNote": "Formal verification, cryptography & quantum frontier signal",
+      "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public k...",
+      "sourceUrl": "https://arxiv.org/abs/2612.13694v1",
+      "sourceLabel": "arXiv API",
+      "discoveredAt": "2026-12-09T09:54:42.597Z"
+    },
+    {
+      "id": "live-arxiv-2612.13693v1",
+      "category": "hackathons",
+      "title": "arXiv Preprint Catalyst: Belief Propagation for Tensor Networks: A Free Energy Perspective",
+      "sponsorOrMarket": "arXiv Primary Feed · Live Research Signal",
+      "horizonOrScale": "Published 2026-12-08",
+      "fitNote": "Formal verification, cryptography & quantum frontier signal",
+      "summary": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its ex...",
+      "sourceUrl": "https://arxiv.org/abs/2612.13693v1",
+      "sourceLabel": "arXiv API",
+      "discoveredAt": "2026-12-09T09:54:42.597Z"
+    }
+  ]
+}

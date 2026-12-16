@@ -1,0 +1,6 @@
+{
+  "name": "Frontier Stack Journal",
+  "description": "Long-form analysis, domain value-capture matrices, and builder playbooks on formal verification, Lean 4 recursive self-improvement, and transposing mathematical rigor onto unverifiable domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
