@@ -35,9 +35,9 @@ export function RoundtablesSection({standalone=false}:{standalone?:boolean}) {
  return <section id="roundtables" className="border-t border-stone-300/80 bg-[#f5f4f8] py-14 md:py-20">
   <div className="mx-auto max-w-6xl px-6">
    <div className="grid gap-6 border-b border-stone-300 pb-10 lg:grid-cols-[1.6fr_1fr] lg:items-end">
-    <div><p className="text-xs font-mono uppercase tracking-[.16em] text-[#5b4c86]">Frontier Stack Roundtables · January 2027</p>
+    <div><p className="text-xs font-mono uppercase tracking-[.16em] text-[#5b4c86]">Frontier Stack Roundtables · Invitation-led</p>
       {standalone?<h1 className="mt-4 font-display text-5xl md:text-6xl font-semibold leading-[1.05] tracking-tight text-[#22243c]">Private capital. Frontier intelligence.</h1>:<h2 className="mt-4 font-display text-4xl md:text-5xl font-semibold leading-[1.05] tracking-tight text-[#22243c]">Private capital. Frontier intelligence.</h2>}
-      <p className="mt-4 max-w-2xl text-base md:text-lg leading-relaxed text-stone-600">Small, curated discussions during the Davos season. Translate frontier research into practical institutional decisions, with room for candid disagreement and private follow-up.</p>
+      <p className="mt-4 max-w-2xl text-base md:text-lg leading-relaxed text-stone-600">Small, curated independent discussions. Translate frontier research into practical institutional decisions, with room for candid disagreement and private follow-up.</p>
     </div>
     <div className="border-l-2 border-[#8274a6] pl-5 text-sm leading-relaxed text-stone-600"><strong className="block text-[#22243c]">Independent side events</strong><p className="mt-1">Proposed programme. Exact date, location, invitations and attendance are subject to confirmation. Not an official World Economic Forum event.</p></div>
    </div>
