@@ -28,10 +28,10 @@ export function Header() {
             Briefings
           </a>
           <a
-            href="#matrix"
+            href="#roundtables"
             className="whitespace-nowrap shrink-0 transition-colors hover:text-stone-950 hover:underline hover:underline-offset-4"
           >
-            Domain Matrix
+            Roundtables
           </a>
           <a
             href="#opportunities"

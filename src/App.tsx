@@ -7,6 +7,7 @@ import { BriefingsSection } from './components/BriefingsSection';
 import { DomainMatrixSection } from './components/DomainMatrixSection';
 import { OpportunitiesSection } from './components/OpportunitiesSection';
 import { TranspositionSection } from './components/TranspositionSection';
+import { RoundtablesSection } from './components/RoundtablesSection';
 import { SummitSection } from './components/SummitSection';
 import { EngagementSection } from './components/EngagementSection';
 import { DOMAIN_MATRIX } from './data/domainMatrix';
@@ -45,6 +46,7 @@ export default function App() {
     setTimeout(() => setExportedRecently(false), 2500);
   };
 
+  if (window.location.pathname.replace(/\/$/, "") === "/roundtables") return <div className="min-h-screen bg-[#f5f4f8]"><header className="border-b border-stone-300 bg-white"><div className="mx-auto max-w-6xl px-6 py-5 flex flex-wrap gap-5 justify-between"><a href="/" className="font-display text-2xl font-semibold text-[#22243c]">Frontier Stack Journal</a><nav className="flex gap-4 text-sm"><a href="/#briefings">Briefings</a><a href="/#summit">Summits</a><a href="https://ai-academy-v6-wheat.vercel.app/store">Executive Bench</a></nav></div></header><main><RoundtablesSection standalone/></main></div>;
   return (
     <div id="top" className="min-h-screen bg-[#FBF9F5] text-stone-900">
       <Header />
@@ -163,6 +165,7 @@ export default function App() {
         <DomainMatrixSection />
         <OpportunitiesSection />
         <TranspositionSection />
+        <RoundtablesSection />
         <SummitSection />
         <EngagementSection />
       </main>
