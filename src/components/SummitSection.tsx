@@ -45,13 +45,13 @@ export function SummitSection() {
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between border-b border-stone-300 pb-6">
           <div>
             <p className="text-xs uppercase tracking-widest text-[#1E3A8A] font-mono">
-              Frontier Stack Summit Series · January – February 2027
+              Frontier Stack Summit Series · Forthcoming series
             </p>
             <h2 className="mt-2 font-display text-3xl md:text-4xl font-semibold text-stone-900">
               London · Zurich · St. Moritz Roundtable · Paris · Bengaluru
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-stone-600">
-              Four full-day practitioner summits and one strictly closed-door Alpine roundtable uniting frontier AI architects, formal verification researchers, post-quantum cryptographers, silicon designers, and institutional capital.
+              Four proposed practitioner summits and one invitation-led Alpine roundtable uniting frontier AI architects, formal verification researchers, post-quantum cryptographers, silicon designers, and institutional capital.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export function SummitSection() {
                   <div className="mt-4 overflow-hidden border border-stone-300 bg-[#FBF9F5]">
                     {!coverError ? (
                       <img
-                        src="/src/assets/images/summit_brochure_cover_1796808018268.jpg"
+                        src={import.meta.env.BASE_URL+"src/assets/images/summit_brochure_cover_1796808018268.jpg"}
                         alt="Frontier Stack Summit Series architectural cover representing London, Zurich, St. Moritz Roundtable, Paris, and Bengaluru"
                         referrerPolicy="no-referrer"
                         onError={() => setCoverError(true)}
@@ -144,7 +144,7 @@ export function SummitSection() {
                   </div>
                 </div>
                 <p className="mt-3 border-t border-stone-300/70 pt-2.5 text-xs font-serif italic text-stone-600">
-                  Complimentary archival print editions of Frontier Stack Journal Issue No. 14 are provided to delegates at every stop.
+                  Publication and event details will be confirmed with registered participants.
                 </p>
               </div>
 
@@ -152,13 +152,13 @@ export function SummitSection() {
               <div className="lg:col-span-8 border border-stone-300 bg-[#FBF9F5] p-6 md:p-8 flex flex-col justify-between">
                 <div>
                   <p className="text-xs font-mono uppercase tracking-wider text-[#1E3A8A]">
-                    2027 Global Calendar &amp; Attendee Guide
+                    Proposed locations &amp; attendee guide
                   </p>
                   <h3 className="mt-1 font-display text-2xl md:text-3xl font-semibold text-stone-900">
                     Frontier Stack Summit Description
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-stone-700">
-                    The Frontier Stack Summit Series gathers technical practitioners and institutional principals across five global capitals of compute, formal mathematics, cryptography, and digital capital. London, Zurich, Paris, and Bengaluru host full-day single-track Summits with strict practitioner rigor; St. Moritz hosts an intimate, non-attribution Roundtable examining human agency and machine intelligence.
+                    The Frontier Stack Summit Series gathers technical practitioners and institutional principals across five global capitals of compute, formal mathematics, cryptography, and digital capital. London, Zurich, Paris, and Bengaluru are proposed locations for single-track Summits with strict practitioner rigor; St. Moritz is proposed for an intimate, non-attribution Roundtable examining human agency and machine intelligence.
                   </p>
 
                   {/* City / Date / Time Schedule Table */}
@@ -257,7 +257,7 @@ export function SummitSection() {
                         {loc.formatLabel} · {loc.country}
                       </span>
                       <span className="text-stone-500 tabular-nums">
-                        {loc.date.replace(/Tuesday,|Thursday,/, '').trim()}
+                        {loc.date}
                       </span>
                     </div>
 
@@ -443,12 +443,12 @@ export function SummitSection() {
               <div className="lg:col-span-8">
                 <p className="text-xs font-mono uppercase tracking-wider text-stone-500">
                   {activeLocation.isRoundtable
-                    ? 'Saturday 16 January · The Four Movements'
+                    ? 'Proposed program · The Four Movements'
                     : `${activeLocation.city} Program Agenda`}
                 </p>
                 <div className="mt-4 divide-y divide-stone-200 border border-stone-300">
                   {activeLocation.agenda.map((slot) => (
-                    <div key={slot.time} className="p-4 flex flex-col sm:flex-row sm:gap-6">
+                    <div key={slot.title} className="p-4 flex flex-col sm:flex-row sm:gap-6">
                       <span className="font-mono text-xs text-[#1E3A8A] shrink-0 w-28 tabular-nums">
                         {slot.time}
                       </span>
