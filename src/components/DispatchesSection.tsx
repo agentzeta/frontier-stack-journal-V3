@@ -140,7 +140,7 @@ export function DispatchesSection() {
                 <figure className="my-8 border border-stone-300 bg-[#F4F0E8] p-4">
                   {!infoImgError ? (
                     <img
-                      src={activeArticle.infographic.src}
+                      src={activeArticle.infographic.src.startsWith("/")?import.meta.env.BASE_URL+activeArticle.infographic.src.slice(1):activeArticle.infographic.src}
                       alt={activeArticle.infographic.alt}
                       referrerPolicy="no-referrer"
                       onError={() => setInfoImgError(true)}
@@ -166,7 +166,7 @@ export function DispatchesSection() {
                 <figure className="my-8 border border-stone-300 bg-[#F4F0E8] p-4">
                   {!primaryImgError ? (
                     <img
-                      src={activeArticle.primarySourceFigure.src}
+                      src={activeArticle.primarySourceFigure.src.startsWith("/")?import.meta.env.BASE_URL+activeArticle.primarySourceFigure.src.slice(1):activeArticle.primarySourceFigure.src}
                       alt={activeArticle.primarySourceFigure.alt}
                       referrerPolicy="no-referrer"
                       onError={() => setPrimaryImgError(true)}
