@@ -46,7 +46,7 @@ export default function App() {
     setTimeout(() => setExportedRecently(false), 2500);
   };
 
-  if (window.location.pathname.replace(/\/$/, "") === "/roundtables") return <div className="min-h-screen bg-[#f5f4f8]"><header className="border-b border-stone-300 bg-white"><div className="mx-auto max-w-6xl px-6 py-5 flex flex-wrap gap-5 justify-between"><a href="/" className="font-display text-2xl font-semibold text-[#22243c]">Frontier Stack Journal</a><nav className="flex gap-4 text-sm"><a href="/#briefings">Briefings</a><a href="/#summit">Summits</a><a href="https://ai-academy-v6-wheat.vercel.app/store">Executive Bench</a></nav></div></header><main><RoundtablesSection standalone/></main></div>;
+  if (window.location.pathname.replace(/\/$/, "").endsWith("/roundtables")) return <div className="min-h-screen bg-[#f5f4f8]"><header className="border-b border-stone-300 bg-white"><div className="mx-auto max-w-6xl px-6 py-5 flex flex-wrap gap-5 justify-between"><a href={import.meta.env.BASE_URL} className="font-display text-2xl font-semibold text-[#22243c]">Frontier Stack Journal</a><nav className="flex gap-4 text-sm"><a href={import.meta.env.BASE_URL+"#briefings"}>Briefings</a><a href={import.meta.env.BASE_URL+"#summit"}>Summits</a><a href="https://ai-academy-v6-wheat.vercel.app/store">Executive Bench</a></nav></div></header><main><RoundtablesSection standalone/></main></div>;
   return (
     <div id="top" className="min-h-screen bg-[#FBF9F5] text-stone-900">
       <Header />
